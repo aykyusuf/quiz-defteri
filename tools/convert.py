@@ -42,9 +42,18 @@ def join_lines(lines):
     return "\n".join(out)
 
 
-def split_explanation(body):
-    """'b) Ahlak  (Açıklama.)' -> ('b) Ahlak', 'Açıklama.')"""
-    idx = body.find("(")
+def split_explanation(body, option=None):
+    """'b) Ahlak  (Açıklama.)' -> ('b) Ahlak', 'Açıklama.')
+
+    option: doğru şıkkın metni. Şıkkın kendisinde parantez varsa ("Öğrenci (learner)")
+    açıklama ancak şık metni bittikten sonra başlar.
+    """
+    start = 0
+    if option:
+        m = re.match(r"(?:[a-dA-D]\)\s*)?" + re.escape(option), body)
+        if m:
+            start = m.end()
+    idx = body.find("(", start)
     if idx == -1:
         return body.strip(), ""
     label, expl = body[:idx].strip(), body[idx:].strip()
@@ -93,7 +102,8 @@ def finish_question(q, problems, where):
         if len(opts) != 4 or any(letter is None for _, letter, _ in opts):
             problems.append(f"{where}: şıklar a-d düzeninde değil")
 
-    label, expl = split_explanation(join_lines(body_lines))
+    label, expl = split_explanation(
+        join_lines(body_lines), texts[q["answer"]] if q["answer"] is not None else None)
     q["explanation"] = expl
 
     # Çapraz kontrol: "Cevap:" satırı [✔] işaretiyle aynı şıkkı mı söylüyor?

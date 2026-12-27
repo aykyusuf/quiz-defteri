@@ -3276,9 +3276,9 @@ KISA ÖZET:
    ✔ Cevap: YANLIŞ  (Yasak değil; bu yaygın bir sorun.)
 
 2) Ulusal Eğitim İstatistikleri Merkezi'nden alınan verilere dayanarak, BLS'nin yılda yaklaşık 130,000 yeni ABD teknoloji iş ilanına ihtiyaç duyduğu şeyi doldurmak için her yıl yaklaşık 53,000 yeni bilgisayar ve bilgi bilimi mezunu bulunmaktadır.
-   [✔] Doğru
-   [ ] Yanlış
-   ✔ Cevap: DOĞRU   [kontrol et - mezun sayısı kitapta farklı olabilir]
+   [ ] Doğru
+   [✔] Yanlış
+   ✔ Cevap: YANLIŞ  (Rakamlar ters verilmiş. Bölüm 10, slayt 12: yılda 130.000 mezun, 53.000 yeni iş.)
 
 3) Yabancı profesyoneller H-1B vizelerini kalıcı yeşil kartlara dönüştürebilirler.
    [✔] Doğru
@@ -3553,11 +3553,12 @@ KISA ÖZET:
    ✔ Cevap: c) Bilgisayar programcıları ve sistem analistleri
 
 48) Aşağıdakilerden hangisi Ulusal Eğitim İstatistikleri Merkezi'nden alınan verilere dayanarak beyan edilen lisans bilgisayar bilimleri bölümlerinin sayısı hakkında doğru bir ifadedir?
-   [✔] a) Bu alanda çalışan sayısının azalacağı öngörüsüne rağmen kayıtlarda bir artış oldu.
-   [ ] b) Her yıl yaklaşık 130.000 yeni bilgisayar ve bilgi bilimi mezunu var.
+   [ ] a) Bu alanda çalışan sayısının azalacağı öngörüsüne rağmen kayıtlarda bir artış oldu.
+   [✔] b) Her yıl yaklaşık 130.000 yeni bilgisayar ve bilgi bilimi mezunu var.
    [ ] c) Son on iki yıldır kayıtlarda istikrarlı bir düşüş oldu.
    [ ] d) Kayıt seviyesi son on yıldır yaklaşık olarak aynı kalmıştır.
-   ✔ Cevap: a) Kayıtlarda bir artış oldu.   [kontrol et - şıkkın çevirisi bozuk]
+   ✔ Cevap: b) Her yıl yaklaşık 130.000 yeni bilgisayar ve bilgi bilimi mezunu var.
+   (Bölüm 10, slayt 12: "Her yıl 130.000 ABD bilgisayar ve bilgi bilimi mezunu".)
 
 49) H-1B vizesine başvuran şirketler, meslek için ortalama maaşın en az yüzde kaçı kadar bir ücret teklif etmelidir?
    [ ] a) 75%

@@ -1339,12 +1339,11 @@ PAZARLAMA / ÜCRET TÜRLERİ:
 
 20) Sunuma göre araba kullanırken mesajlaşan veya sosyal medya kullanan bir sürücünün kazaya karışma riski kaç kat artar?
    [ ] a) 2 kat
-   [✔] b) 4 kat
-   [ ] c) 8 kat
+   [ ] b) 4 kat
+   [✔] c) 8 kat
    [ ] d) 20 kat
-   ✔ Cevap: b) 4 kat   [kontrol et]
-   (Kitap "telefonla konuşurken sürüş riski 4 katına çıkarır" diyor. Bazı
-   kaynaklar mesajlaşma için ~23 kat der; hocanın slaytında 20 yazıyorsa d.)
+   ✔ Cevap: c) 8 kat
+   (Bölüm 9, slayt 18: "bir kazaya karışma riski sekiz kat daha yüksektir.")
 
 
 

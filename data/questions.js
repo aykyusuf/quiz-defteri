@@ -2425,7 +2425,7 @@ window.QUIZ_DATA = {
         "Girdi verisi"
        ],
        "answer": 1,
-       "explanation": "(learner)  (Model = tahmini yapan; öğrenci = parametreleri ayarlayan.)"
+       "explanation": "Model = tahmini yapan; öğrenci = parametreleri ayarlayan."
       },
       {
        "id": "yeni-8-9",
@@ -2617,7 +2617,7 @@ window.QUIZ_DATA = {
         "Canlı teletıp"
        ],
        "answer": 2,
-       "explanation": "(evde) izleme"
+       "explanation": ""
       }
      ],
      "summary": "SAĞLIK KAYITLARI (karıştırma):\n- EMR: TEK kuruluşun kaydı, dışarıyla kolay paylaşılmaz\n- EHR: hastanın TÜM geçmişi, kuruluşlar arası paylaşılır\n- PHR: hastanın kendi kaydı (bağlı PHR = hasta portalı)\n- HIE: kuruluşlar arası bilgi paylaşma SÜRECİ"
@@ -2936,7 +2936,7 @@ window.QUIZ_DATA = {
        "id": "yeni-9-20",
        "no": 20,
        "text": "Sunuma göre araba kullanırken mesajlaşan veya sosyal medya kullanan bir sürücünün kazaya karışma riski kaç kat artar?",
-       "uncertain": true,
+       "uncertain": false,
        "uncertainNote": "",
        "type": "mc",
        "options": [
@@ -2945,8 +2945,8 @@ window.QUIZ_DATA = {
         "8 kat",
         "20 kat"
        ],
-       "answer": 1,
-       "explanation": "Kitap \"telefonla konuşurken sürüş riski 4 katına çıkarır\" diyor. Bazı kaynaklar mesajlaşma için ~23 kat der; hocanın slaytında 20 yazıyorsa d."
+       "answer": 2,
+       "explanation": "Bölüm 9, slayt 18: \"bir kazaya karışma riski sekiz kat daha yüksektir.\""
       }
      ],
      "summary": "PAZARLAMA / ÜCRET TÜRLERİ:\n- Organik: platformun kendi araçlarıyla topluluk oluşturma\n- Ücretli: reklam için ödeme (BGBM veya tıklama başına)\n- Kazanılmış: yorumlar, paylaşımlar, basın haberleri\n- Viral: insanların mesajı başkalarına iletmesi\n- BGBM (CPM): her 1.000 gösterim için ödeme (tıklansın tıklanmasın)\n- Tıklama başına (CPC): sadece tıklanınca ödeme"
@@ -4550,7 +4550,7 @@ window.QUIZ_DATA = {
         "SysAdmin, Denetim, Ağ, Güvenlik (SANS) Enstitüsü"
        ],
        "answer": 0,
-       "explanation": "SIIA"
+       "explanation": ""
       },
       {
        "id": "eski-2-27",
@@ -4902,7 +4902,7 @@ window.QUIZ_DATA = {
         "Ulusal Mühendislik ve Ölçme Denetçileri Konseyi (NCEES)"
        ],
        "answer": 2,
-       "explanation": "SEC"
+       "explanation": ""
       },
       {
        "id": "eski-2-49",
@@ -4966,7 +4966,7 @@ window.QUIZ_DATA = {
         "SysAdmin, Denetim, Ağ, Güvenlik (SANS) Enstitüsü"
        ],
        "answer": 0,
-       "explanation": "BSA"
+       "explanation": ""
       },
       {
        "id": "eski-2-53",
@@ -5700,7 +5700,7 @@ window.QUIZ_DATA = {
         "CAPTCHA"
        ],
        "answer": 1,
-       "explanation": "BYOD"
+       "explanation": ""
       },
       {
        "id": "eski-3-43",
@@ -7296,7 +7296,7 @@ window.QUIZ_DATA = {
         "İletişim Ahlakı Yasası (CDA)"
        ],
        "answer": 1,
-       "explanation": "CIPA"
+       "explanation": ""
       },
       {
        "id": "eski-5-37",
@@ -7829,7 +7829,7 @@ window.QUIZ_DATA = {
         "Lanham Yasası"
        ],
        "answer": 2,
-       "explanation": "EEA"
+       "explanation": ""
       },
       {
        "id": "eski-6-30",
@@ -7925,7 +7925,7 @@ window.QUIZ_DATA = {
         "Tekdüzen Ticari Sırlar Yasası (UTSA)"
        ],
        "answer": 3,
-       "explanation": "UTSA"
+       "explanation": ""
       },
       {
        "id": "eski-6-36",
@@ -8021,7 +8021,7 @@ window.QUIZ_DATA = {
         "Fikri Mülkiyet için Kaynaklara ve Organizasyona Öncelik Verme (PRO-IP) Yasası"
        ],
        "answer": 1,
-       "explanation": "DMCA"
+       "explanation": ""
       },
       {
        "id": "eski-6-42",
@@ -9084,7 +9084,7 @@ window.QUIZ_DATA = {
         "Yetenek Olgunluk Modeli Entegrasyonu (CMMI)"
        ],
        "answer": 2,
-       "explanation": "FMEA"
+       "explanation": ""
       }
      ],
      "summary": "KISA ÖZET (test türleri):\n- Statik test: kodu ÇALIŞTIRMADAN statik analizörle incelemek\n- Dinamik test: test verisi girip sonucu beklenenle karşılaştırmak\n- Kara kutu: iç işleyiş BİLİNMEZ, sadece girdi/çıktı\n- Beyaz kutu: iç işleyiş BİLİNİR\n- Entegrasyon testi: birimler birleştirilip birlikte test edilir\n- Sistem testi: alt sistemler birleşip tüm sistem test edilir\n- Kullanıcı kabul testi: eğitimli son kullanıcılar yapar CMMI seviyeleri: 1 İlk (kaotik) → 2 Yönetilen → 3 Tanımlanan → 4 Kantitatif yönetilen → 5 Optimize eden"
@@ -10846,15 +10846,15 @@ window.QUIZ_DATA = {
        "id": "eski-10-2",
        "no": 2,
        "text": "Ulusal Eğitim İstatistikleri Merkezi'nden alınan verilere dayanarak, BLS'nin yılda yaklaşık 130,000 yeni ABD teknoloji iş ilanına ihtiyaç duyduğu şeyi doldurmak için her yıl yaklaşık 53,000 yeni bilgisayar ve bilgi bilimi mezunu bulunmaktadır.",
-       "uncertain": true,
-       "uncertainNote": "mezun sayısı kitapta farklı olabilir",
+       "uncertain": false,
+       "uncertainNote": "",
        "type": "tf",
        "options": [
         "Doğru",
         "Yanlış"
        ],
-       "answer": 0,
-       "explanation": ""
+       "answer": 1,
+       "explanation": "Rakamlar ters verilmiş. Bölüm 10, slayt 12: yılda 130.000 mezun, 53.000 yeni iş."
       },
       {
        "id": "eski-10-3",
@@ -11534,8 +11534,8 @@ window.QUIZ_DATA = {
        "id": "eski-10-48",
        "no": 48,
        "text": "Aşağıdakilerden hangisi Ulusal Eğitim İstatistikleri Merkezi'nden alınan verilere dayanarak beyan edilen lisans bilgisayar bilimleri bölümlerinin sayısı hakkında doğru bir ifadedir?",
-       "uncertain": true,
-       "uncertainNote": "şıkkın çevirisi bozuk",
+       "uncertain": false,
+       "uncertainNote": "",
        "type": "mc",
        "options": [
         "Bu alanda çalışan sayısının azalacağı öngörüsüne rağmen kayıtlarda bir artış oldu.",
@@ -11543,8 +11543,8 @@ window.QUIZ_DATA = {
         "Son on iki yıldır kayıtlarda istikrarlı bir düşüş oldu.",
         "Kayıt seviyesi son on yıldır yaklaşık olarak aynı kalmıştır."
        ],
-       "answer": 0,
-       "explanation": ""
+       "answer": 1,
+       "explanation": "Bölüm 10, slayt 12: \"Her yıl 130.000 ABD bilgisayar ve bilgi bilimi mezunu\"."
       },
       {
        "id": "eski-10-49",

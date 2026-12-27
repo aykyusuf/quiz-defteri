@@ -1,7 +1,19 @@
 # Quiz Defteri
 
 BT Etiği dersinin 10 bölümü için ~750 soruluk çalışma ve deneme sitesi.
-Eski bir defter görünümünde: ceviz masa, sararmış kâğıt, sayfası kıvrılarak çevrilen kitap.
+Mavi kaplı bir okul defteri gibi: kapağı açılır, sayfaları çevrilir, şıklar fosforlu kalemle işaretlenir.
+Açık ve koyu teması var; ilk açılışta cihazın ayarına uyar.
+
+## Neler var
+
+- **Bölümler:** her bölümün yeni ve eski quizi, sayfa sayfa çözülür.
+- **Deneme sınavı:** kapsamı, soru sayısını ve süreyi sen seçersin; cevaplar sonda görünür.
+- **Yanlışlarım, İşaretlediklerim:** yanlış yaptığın ve köşesini kıvırdığın sorular.
+- **Tüm sorular (`#/all`):** bütün sorular cevaplarıyla tek sayfada. Kaynağa ve bölüme göre süzülür,
+  aranır, cevapları gizlenip kendini denemek için kullanılır ve yazdırılır.
+  Adres süzgeci tutar: `#/all/yeni`, `#/all/3`, `#/all/eski/3`.
+
+İlerleme, işaretler ve kalem rengi sadece kendi tarayıcında saklanır.
 
 ## Soruları güncellemek
 
@@ -13,14 +25,12 @@ Sorular `kaynak/*.txt` dosyalarından üretilir. Bir soruyu düzeltmek için:
 
 `data/questions.js` elle düzenlenmez; her seferinde script tarafından yeniden yazılır.
 
-## Dokular
+## Kullanılanlar
 
-`img/` içindeki kâğıt, ahşap ve deri dokuları `python3 tools/textures.py` ile üretilir
-(numpy ve Pillow gerekir). Dışarıdan alınmış görsel yoktur.
-
-## Kullanılan kütüphane
-
-Sayfa çevirme efekti: [StPageFlip](https://github.com/Nodlik/StPageFlip) (MIT), `js/vendor/` içinde.
+- Sayfa çevirme efekti: [StPageFlip](https://github.com/Nodlik/StPageFlip) (MIT), `js/vendor/` içinde.
+- İkonlar: [Tabler Icons](https://tabler.io/icons) (MIT), `index.html` içinde.
+- Yazı tipleri: Gabarito, Atkinson Hyperlegible Next ve Caveat, Google Fonts'tan yüklenir.
+  İnternet yoksa site cihazdaki yazı tipleriyle açılır.
 
 ## Yerelde açmak
 
