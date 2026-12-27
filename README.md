@@ -1,19 +1,29 @@
 # Quiz Defteri
 
-BT Etiği dersinin 10 bölümü için ~750 soruluk çalışma ve deneme sitesi.
-Mavi kaplı bir okul defteri gibi: kapağı açılır, sayfaları çevrilir, şıklar fosforlu kalemle işaretlenir.
+BT Etiği dersinin 10 bölümü için 752 soruluk çalışma ve deneme sitesi.
+Site doğrudan sorularla açılır; bir defterin yaprakları gibi okunur, doğru cevaplar sarı fosforlu kalemle çizilidir.
 Açık ve koyu teması var; ilk açılışta cihazın ayarına uyar.
 
 ## Neler var
 
-- **Bölümler:** her bölümün yeni ve eski quizi, sayfa sayfa çözülür.
-- **Deneme sınavı:** kapsamı, soru sayısını ve süreyi sen seçersin; cevaplar sonda görünür.
-- **Yanlışlarım, İşaretlediklerim:** yanlış yaptığın ve köşesini kıvırdığın sorular.
-- **Tüm sorular (`#/all`):** bütün sorular cevaplarıyla tek sayfada. Kaynağa ve bölüme göre süzülür,
-  aranır, cevapları gizlenip kendini denemek için kullanılır ve yazdırılır.
-  Adres süzgeci tutar: `#/all/yeni`, `#/all/3`, `#/all/eski/3`.
+- **Oku:** sorular cevapları ve açıklamalarıyla. Bölüm ve set (yeni, eski, ikisi) seçilir, bütün sorularda aranır.
+- **Çöz:** cevaplar kapanır, sorular aynı sayfada cevaplanır.
+- **Quizi başlat:** ekrandaki seçimi tek tek, büyük yazıyla çözersin; kaldığın yerden devam eder.
+  Soru haritası doğruları, yanlışları ve boşları gösterir. "Çöz" ile aynı cevapları kullanır.
+- **Tüm soruları oku:** 752 sorunun hepsi tek sayfada. Yazdırılabilir; Çöz açıkken cevapsız basılır.
+- **Deneme:** soruları, bölümü, soru sayısını ve süreyi sen seçersin; cevaplar sonda görünür.
+- **Yanlışlarım, İşaretlediklerim:** yanlış yaptığın ve işaretlediğin sorular.
 
-İlerleme, işaretler ve kalem rengi sadece kendi tarayıcında saklanır.
+İlerleme ve işaretler sadece kendi tarayıcında saklanır.
+
+Bilgisayarda klavye: 1-4 şık seçer, Enter kontrol eder ve ilerler, ok tuşları soru değiştirir.
+
+## Adresler
+
+- `#/all`: bütün sorular. Adres seçimi tutar: `#/all/yeni`, `#/all/3`, `#/all/eski/3`.
+- `#/quiz/yeni-3`: 3. bölümün yeni quizi.
+- `#/mix/all`: bütün sorular karışık (`yeni` ve `eski` de olur).
+- `#/wrong`, `#/marked`, `#/exam`: yanlışlar, işaretliler, deneme.
 
 ## Soruları güncellemek
 
@@ -22,15 +32,14 @@ Sorular `kaynak/*.txt` dosyalarından üretilir. Bir soruyu düzeltmek için:
 1. `kaynak/` içindeki ilgili `.txt` dosyasını düzenle.
 2. Proje klasöründe çalıştır: `python3 tools/convert.py`
 3. Rapordaki **SORUNLAR** bölümü "yok" olmalı.
+4. `index.html` içindeki `?v=` numaralarını bir artır; yoksa tarayıcı eski soruları gösterebilir.
 
 `data/questions.js` elle düzenlenmez; her seferinde script tarafından yeniden yazılır.
 
 ## Kullanılanlar
 
-- Sayfa çevirme efekti: [StPageFlip](https://github.com/Nodlik/StPageFlip) (MIT), `js/vendor/` içinde.
 - İkonlar: [Tabler Icons](https://tabler.io/icons) (MIT), `index.html` içinde.
-- Yazı tipleri: Gabarito, Atkinson Hyperlegible Next ve Caveat, Google Fonts'tan yüklenir.
-  İnternet yoksa site cihazdaki yazı tipleriyle açılır.
+- Yazı tipi: Sofia Sans, Google Fonts'tan yüklenir. İnternet yoksa site cihazdaki yazı tipiyle açılır.
 
 ## Yerelde açmak
 

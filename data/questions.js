@@ -9470,7 +9470,7 @@ window.QUIZ_DATA = {
        "type": "mc",
        "options": [
         "İşgücü İnovasyonu",
-        "Dış Kaynak Kullanımı (Outsourc",
+        "Dış Kaynak Kullanımı (Outsourcing)",
         "Emek verimliliği",
         "İşyeri otomasyonu"
        ],
@@ -11347,7 +11347,7 @@ window.QUIZ_DATA = {
        "type": "mc",
        "options": [
         "ortak istihdam",
-        "Dış Kaynak Kullanımı (Outsourc",
+        "Dış Kaynak Kullanımı (Outsourcing)",
         "Çalışan kiralama",
         "bilgi uçurma"
        ],

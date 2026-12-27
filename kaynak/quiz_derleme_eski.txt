@@ -2636,7 +2636,7 @@ KISA ÖZET:
 
 27) Üretilen mal ve hizmetlerin miktarını (çıktı) bu mal ve hizmetlerin üretiminde kullanılan çalışma saati sayısıyla karşılaştıran bir ekonomik performans ölçüsü aşağıdakilerden hangisi olarak bilinir?
    [ ] a) İşgücü İnovasyonu
-   [ ] b) Dış Kaynak Kullanımı (Outsourc
+   [ ] b) Dış Kaynak Kullanımı (Outsourcing)
    [✔] c) Emek verimliliği
    [ ] d) İşyeri otomasyonu
    ✔ Cevap: c) Emek verimliliği
@@ -3470,7 +3470,7 @@ KISA ÖZET:
 
 36) Aşağıdaki uygulamalardan hangisinde bir işletme, işgücünün tamamını veya bir kısmını, insan kaynakları ile ilgili tüm faaliyetleri ve maliyetleri üstlenen başka bir firmaya devreder?
    [ ] a) ortak istihdam
-   [ ] b) Dış Kaynak Kullanımı (Outsourc
+   [ ] b) Dış Kaynak Kullanımı (Outsourcing)
    [✔] c) Çalışan kiralama
    [ ] d) bilgi uçurma
    ✔ Cevap: c) Çalışan kiralama
